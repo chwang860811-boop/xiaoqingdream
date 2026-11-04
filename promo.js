@@ -29,11 +29,12 @@
   fetch('data/youtube.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('feed unavailable'); return r.json(); }).then(data => {
     const videos = (data.videos || []).filter(v => validId(v.id) && typeof v.title === 'string');
     if (!videos.length) return;
-    const latest = videos[0];
+    const latest = videos.find(video => video.kind !== 'short') || videos[0];
     sections.forEach(section => {
       if (latest.id !== section.dataset.featuredId) {
         const image = section.querySelector('.release-art img'); image.src = thumb(latest.id); image.alt = latest.title;
         section.querySelector('.release-art').href = yt(latest.id);
+        section.querySelector('.release-art').setAttribute('aria-label', '在 YouTube 觀看 ' + latest.title);
         section.querySelector('.release-art').target = '_blank'; section.querySelector('.release-art').rel = 'noopener';
         section.querySelector('.release-copy h2').textContent = latest.title;
         section.querySelector('.release-artist').textContent = data.channelName || 'VYREN MUSIC';
@@ -55,3 +56,4 @@
     });
   }).catch(() => { /* Keep the complete static promotion if the feed cannot load. */ });
 })();
+

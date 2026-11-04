@@ -3,8 +3,15 @@
     "vyron": {
       "featured": [
         {
+          "id": "sQP2AjrqlX0",
+          "title": "陸以辰《後來才懂》｜Official Lyric Video｜華語流行音樂 2026",
+          "published": "2026-10-18T19:35:30-07:00",
+          "kind": "video",
+          "featured": true
+        },
+        {
           "id": "RGlxzoVHDek",
-          "title": "陸以辰 LU YICHEN《晚一點也沒關係》｜官方歌詞版 MV｜VYRON MUSIC",
+          "title": "陸以辰 LU YICHEN《晚一點也沒關係》｜Official Lyric Video｜華語流行音樂 2026",
           "published": "2026-10-15T23:06:10-07:00",
           "kind": "video",
           "featured": true
@@ -19,14 +26,26 @@
       ],
       "latest": [
         {
+          "id": "sQP2AjrqlX0",
+          "title": "陸以辰《後來才懂》｜Official Lyric Video｜華語流行音樂 2026",
+          "published": "2026-10-18T19:35:30-07:00",
+          "kind": "video"
+        },
+        {
+          "id": "uLiJbgCgImA",
+          "title": "陸以辰 LU YICHEN《你不知道的以後》｜Official Lyric Video｜華語流行音樂 2026",
+          "published": "2026-10-16T21:00:34-07:00",
+          "kind": "video"
+        },
+        {
           "id": "RGlxzoVHDek",
-          "title": "陸以辰 LU YICHEN《晚一點也沒關係》｜官方歌詞版 MV｜VYRON MUSIC",
+          "title": "陸以辰 LU YICHEN《晚一點也沒關係》｜Official Lyric Video｜華語流行音樂 2026",
           "published": "2026-10-15T23:06:10-07:00",
           "kind": "video"
         },
         {
           "id": "jV5J6WBLklA",
-          "title": "陸以辰 LU YICHEN《如果那天沒放手》｜官方歌詞版｜VYRON MUSIC",
+          "title": "陸以辰 LU YICHEN《如果那天沒放手》Official Lyric Video｜華語流行音樂 2026",
           "published": "2026-10-13T21:15:09-07:00",
           "kind": "video"
         },
@@ -58,27 +77,66 @@
       "channelUrl": "https://www.youtube.com/@VYRONMUSICOFFICIAL",
       "channelId": "UCojpCg055rkp2NJIgH4cyog",
       "channelName": "VYRON MUSIC",
-      "lastCheckedAt": "2026-10-17T00:35:12.038526+00:00"
+      "lastCheckedAt": "2026-11-04T16:09:29.223248+00:00"
     },
     "vyren": {
       "featured": [
         {
+          "id": "-K47JTO1BRQ",
+          "title": "ELENA – Venom in Velvet | Official Sing-Along Lyrics Video",
+          "published": "2026-11-03T22:13:17-08:00",
+          "kind": "video",
+          "featured": true
+        },
+        {
           "id": "tFe1W2CGwgE",
-          "title": "ELENA – The Night I Let You Go (Official Music Video) | VYREN MUSIC",
+          "title": "ELENA – The Night I Let You Go｜Some Goodbyes Never Truly End｜Official Music Video",
           "published": "2026-10-12T05:12:32-07:00",
           "kind": "video",
           "featured": true
         },
         {
           "id": "3es9wob1jHA",
-          "title": "ELENA — Light Me Alive (Official Music Video)",
+          "title": "ELENA – Light Me Alive｜You Make Me Feel Alive Again｜Official Music Video",
+          "published": "2026-10-08T00:42:20-07:00",
+          "kind": "video",
           "featured": true
         }
       ],
       "latest": [
         {
+          "id": "-K47JTO1BRQ",
+          "title": "ELENA – Venom in Velvet | Official Sing-Along Lyrics Video",
+          "published": "2026-11-03T22:13:17-08:00",
+          "kind": "video"
+        },
+        {
+          "id": "1fqOUdJskhQ",
+          "title": "ELENA – Love Me in Color | Official Sing-Along Lyrics Video",
+          "published": "2026-11-03T22:06:01-08:00",
+          "kind": "video"
+        },
+        {
+          "id": "jQVgrepsxKg",
+          "title": "ELENA – If You Only Knew | You Turn My Darkest Days to Gold (Official Lyric Video)",
+          "published": "2026-11-02T04:28:12-08:00",
+          "kind": "video"
+        },
+        {
+          "id": "iaGfdic9FQY",
+          "title": "ELENA × RAVENA – Only You (Official Music Video) | Every Morning When I Wake Up",
+          "published": "2026-11-01T16:49:11-08:00",
+          "kind": "video"
+        },
+        {
+          "id": "MGdzFg8UTzc",
+          "title": "ELENA × JAYDEN – I Can't Get Over You | Official Lyric Video 💔",
+          "published": "2026-10-18T23:17:52-07:00",
+          "kind": "video"
+        },
+        {
           "id": "tFe1W2CGwgE",
-          "title": "ELENA – The Night I Let You Go (Official Music Video) | VYREN MUSIC",
+          "title": "ELENA – The Night I Let You Go｜Some Goodbyes Never Truly End｜Official Music Video",
           "published": "2026-10-12T05:12:32-07:00",
           "kind": "video"
         },
@@ -90,7 +148,7 @@
         },
         {
           "id": "3es9wob1jHA",
-          "title": "ELENA – Light Me Alive (Official Music Video)",
+          "title": "ELENA – Light Me Alive｜You Make Me Feel Alive Again｜Official Music Video",
           "published": "2026-10-08T00:42:20-07:00",
           "kind": "video"
         }
@@ -98,7 +156,7 @@
       "channelUrl": "https://www.youtube.com/@ElenaVYREN",
       "channelId": "UCPHytK_39IBmBsfpl4FFtGw",
       "channelName": "Elena VYREN",
-      "lastCheckedAt": "2026-10-17T00:35:12.038526+00:00"
+      "lastCheckedAt": "2026-11-04T16:09:29.223248+00:00"
     },
     "dodo": {
       "featured": [],
@@ -106,14 +164,21 @@
       "channelUrl": "https://www.youtube.com/@dodokidsongs",
       "channelId": "UCT5qD-32OZEpaXRVVOr00Gw",
       "channelName": "DODO 飛龍世界",
-      "lastCheckedAt": "2026-10-17T00:35:12.038526+00:00",
+      "lastCheckedAt": "2026-11-04T16:09:29.223248+00:00",
       "emptyMessage": "目前未取得此頻道的公開上傳影片，歡迎前往官方頻道查看。"
     },
     "mandopop": {
       "featured": [
         {
+          "id": "cHXdSxYV5Wk",
+          "title": "陸以辰 LU YICHEN《晚一點也沒關係》｜不是所有夢都要趕在今天｜KTV 動態歌詞版",
+          "published": "2026-11-01T23:44:11-08:00",
+          "kind": "video",
+          "featured": true
+        },
+        {
           "id": "0MMvn17n7Eg",
-          "title": "陸以辰 LU YICHEN《晚一點也沒關係》｜官方歌詞版 MV｜VYRON 華語流行音樂",
+          "title": "陸以辰《晚一點也沒關係》｜那些還沒實現的夢，總有一天會變成風景｜官方歌詞 MV",
           "published": "2026-10-15T22:42:22-07:00",
           "kind": "video",
           "featured": true
@@ -128,20 +193,38 @@
       ],
       "latest": [
         {
+          "id": "cHXdSxYV5Wk",
+          "title": "陸以辰 LU YICHEN《晚一點也沒關係》｜不是所有夢都要趕在今天｜KTV 動態歌詞版",
+          "published": "2026-11-01T23:44:11-08:00",
+          "kind": "video"
+        },
+        {
+          "id": "fQ5_HhHe7KY",
+          "title": "凌薇娜 RAVENA × 陸以辰 LU YICHEN《愛到失控》｜R&L 男女對唱 KTV 字幕版｜動態歌詞",
+          "published": "2026-10-29T03:54:16-07:00",
+          "kind": "video"
+        },
+        {
+          "id": "R4MfcVU9Gcs",
+          "title": "陸以辰《你不知道的以後》｜就算全世界都不懂我的夢，我也想把幸福留給你更多｜官方歌詞 MV",
+          "published": "2026-10-16T20:22:13-07:00",
+          "kind": "video"
+        },
+        {
           "id": "0MMvn17n7Eg",
-          "title": "陸以辰 LU YICHEN《晚一點也沒關係》｜官方歌詞版 MV｜VYRON 華語流行音樂",
+          "title": "陸以辰《晚一點也沒關係》｜那些還沒實現的夢，總有一天會變成風景｜官方歌詞 MV",
           "published": "2026-10-15T22:42:22-07:00",
           "kind": "video"
         },
         {
           "id": "Exh76uggfvM",
-          "title": "陸以辰 LU YICHEN《後來才懂》｜2026催淚華語情歌・官方歌詞版｜VYRON MUSIC",
+          "title": "陸以辰《後來才懂》｜你把最好的留在我身旁，卻把辛苦藏進了日常｜官方歌詞 MV",
           "published": "2026-10-15T00:43:57-07:00",
           "kind": "video"
         },
         {
           "id": "OGxegcGQEFo",
-          "title": "陸以辰 LU YICHEN《如果那天沒放手》｜官方歌詞版 MV｜VYRON 華語流行音樂",
+          "title": "陸以辰《如果那天沒放手》｜如果那天我敢挽留，我們會不會走到最後｜官方歌詞 MV",
           "published": "2026-10-13T19:45:27-07:00",
           "kind": "video"
         },
@@ -155,7 +238,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCV9ABG2k1UB9izQNzD7JCkQ",
       "channelId": "UCV9ABG2k1UB9izQNzD7JCkQ",
       "channelName": "VYRON 華語流行音樂",
-      "lastCheckedAt": "2026-10-17T00:35:12.038526+00:00"
+      "lastCheckedAt": "2026-11-04T16:09:29.223248+00:00"
     },
     "healing": {
       "featured": [
@@ -204,8 +287,8 @@
       "channelUrl": "https://www.youtube.com/@VYRONHealingMusic",
       "channelId": "UCjXhjiGnGEQkLWu9f8M7MDA",
       "channelName": "VYRON 靜心音樂",
-      "lastCheckedAt": "2026-10-26T08:04:57.665494+00:00"
+      "lastCheckedAt": "2026-11-04T16:09:29.223248+00:00"
     }
   },
-  "lastSyncedAt": "2026-10-26T08:04:57.665494+00:00"
+  "lastSyncedAt": "2026-11-04T16:09:29.223248+00:00"
 }
